@@ -1,3 +1,5 @@
+**📖 [Read the book online](https://emilianodelamora123-netizen.github.io/Bastet-Minister-of-War/)** — page-by-page HTML reader.
+
 # Bastet, Minister of War
 
 A 6" × 9" portrait illustrated chapter book by **Ara** (target audience: ages 6 to adult).
